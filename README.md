@@ -14,6 +14,8 @@ This is part of the v2 layer of the AI Skills for Media Buyers series — orches
 git clone https://github.com/the-baweja/pre-launch-stack.git ~/.claude/skills/pre-launch-stack
 ```
 
+**Manual:** clone this repo into any skills directory your Claude setup reads from.
+
 ## Why this skill exists
 
 Launching a new Meta campaign without doing the upstream work — pain points, angle, hook, copy, offer — is how most new launches fail in the first 14 days. The 5 sub-skills each solve one piece. Run independently, you get 5 disconnected outputs and have to manually carry context between them. Run as a stack, the outputs compose into a single launch package where every piece reinforces the others.
@@ -77,7 +79,7 @@ This is one of two orchestrators in the **AI Skills for Media Buyers — v2** la
 
 ---
 
-## Want Baweja Media to coach your in-house team through the orchestration pattern + the rest of the system?
+## Want Baweja Media to audit your ad account and explore opportunities to work together?
 
 [→ Book a strategy call](https://webinar.sannidhyabaweja.com/vsl-lp-ind)
 
